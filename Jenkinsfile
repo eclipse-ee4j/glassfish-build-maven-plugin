@@ -35,7 +35,7 @@ pipeline {
         maven 'apache-maven-latest'
       }
       steps {
-        sh 'mvn clean install -Pstaging'
+        sh './mvnw clean install'
       }
     }
   }

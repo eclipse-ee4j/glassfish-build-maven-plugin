@@ -133,7 +133,7 @@
                         <dependency>
                             <groupId>com.puppycrawl.tools</groupId>
                             <artifactId>checkstyle</artifactId>
-                            <version>14.3.0</version>
+                            <version>14.4.0</version>
                         </dependency>
                     </dependencies>
                 </plugin>
@@ -145,6 +145,7 @@
                         <scm>git</scm>
                         <scmOnly>true</scmOnly>
                         <baseDirectory>${project.basedir}</baseDirectory>
+                        <ignoreYear>true</ignoreYear>
                         <exclude>
                             <pattern>LICENSE.md</pattern>
                             <pattern>CONTRIBUTING.md</pattern>
@@ -152,6 +153,9 @@
                             <pattern>NOTICE.md</pattern>
                             <pattern>.github</pattern>
                             <pattern>.gitignore</pattern>
+                            <pattern>.gitignore</pattern>
+                            <pattern>mvnw</pattern>
+                            <pattern>mvnw.bat</pattern>
                         </exclude>
                     </configuration>
                 </plugin>
